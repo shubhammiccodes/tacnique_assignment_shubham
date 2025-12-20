@@ -22,3 +22,10 @@ Build a production-ready MVP for creating and taking quizzes.
 ## Data Model 
 - **Question Types:**
   - `mcq`: Has options, single correct answer.
+
+
+## Reflection
+If I had more time, I would:
+1. Improve validation (ensure correct answer matches one of the options).
+2. Add Authentication for the Admin panel.
+3. Deploy to Vercel (Frontend) and Render (Backend).  
