@@ -1,0 +1,23 @@
+2025-12-20 11:59:43,782 - INFO - Lifespan started. Attempting to connect to MongoDB...
+2025-12-20 11:59:43,782 - ERROR - MONGO_URI environment variable is not set!
+2025-12-20 11:59:43,800 - INFO - AsyncIOMotorClient created.
+2025-12-20 11:59:43,833 - INFO - Beanie initialized successfully.
+2025-12-20 12:00:09,453 - INFO - Received create_quiz request for title: Test
+2025-12-20 12:00:09,462 - INFO - Quiz 'Test' inserted successfully with ID: 6946427105b890134dd59313
+2025-12-20 12:00:35,391 - INFO - Lifespan started. Attempting to connect to MongoDB...
+2025-12-20 12:00:35,392 - ERROR - MONGO_URI environment variable is not set!
+2025-12-20 12:00:35,413 - INFO - AsyncIOMotorClient created.
+2025-12-20 12:00:35,434 - INFO - Beanie initialized successfully.
+2025-12-20 12:01:56,903 - INFO - Lifespan started. Attempting to connect to MongoDB...
+2025-12-20 12:01:56,904 - ERROR - MONGO_URI environment variable is not set!
+2025-12-20 12:01:56,922 - INFO - AsyncIOMotorClient created.
+2025-12-20 12:01:56,946 - INFO - Beanie initialized successfully.
+2025-12-20 12:02:22,060 - INFO - Lifespan started. Attempting to connect to MongoDB...
+2025-12-20 12:02:22,061 - INFO - Constructed MONGO_URI from components using mongodb+srv.
+2025-12-20 12:02:22,061 - INFO - MONGO_URI found/constructed.
+2025-12-20 12:02:22,070 - ERROR - Failed to initialize database: Username and password must be escaped according to RFC 3986, use urllib.parse.quote_plus
+2025-12-20 12:02:38,755 - INFO - Lifespan started. Attempting to connect to MongoDB...
+2025-12-20 12:02:38,755 - INFO - Constructed MONGO_URI from components using mongodb+srv.
+2025-12-20 12:02:38,756 - INFO - MONGO_URI found/constructed.
+2025-12-20 12:02:38,787 - INFO - AsyncIOMotorClient created.
+2025-12-20 12:02:48,540 - INFO - Beanie initialized successfully with database: quiz_db
